@@ -11,7 +11,7 @@ Aplicativo para Windows que mantém uma fila de links de vídeo e salva cada um 
 - Opção de embutir a miniatura como capa do MP3.
 - Pasta de destino configurável (padrão: pasta Músicas do usuário).
 - Itens com erro são tentados de novo no próximo "Baixar Todos".
-- Atualização automática do yt-dlp e do FFmpeg, com verificação de integridade (SHA-256).
+- Atualização do próprio aplicativo (a partir da versão 1.1.0), do yt-dlp e do FFmpeg, com verificação de integridade (SHA-256).
 
 ## Download
 
@@ -35,6 +35,12 @@ O executável não tem assinatura digital, então o Windows pode exibir "O Windo
 3. Repita para quantos links quiser.
 4. Clique em **Baixar Todos**.
 
+## Atualização
+
+Ao abrir, o app avisa quando há uma versão nova. Clique em **Atualizar e reiniciar**: ele baixa, instala e reabre sozinho, mantendo suas configurações e a pasta `bin`.
+
+Quem usa a versão 1.0.0 precisa baixar e extrair a versão nova manualmente uma vez.
+
 ## Requisitos
 
 - Windows 10 ou 11, 64 bits.
@@ -51,7 +57,7 @@ O executável não tem assinatura digital, então o Windows pode exibir "O Windo
 Este repositório e os arquivos de release **não incluem** o yt-dlp nem o FFmpeg. Eles são baixados pelo aplicativo, no computador do usuário, diretamente das fontes oficiais:
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — releases oficiais no GitHub.
-- [FFmpeg](https://ffmpeg.org/) — build "essentials" de [gyan.dev](https://www.gyan.dev/ffmpeg/builds/), licenciado sob GPLv3.
+- [FFmpeg](https://ffmpeg.org/) — build "essentials" de [gyan.dev](https://github.com/GyanD/codexffmpeg), licenciado sob GPLv3.
 
 O aplicativo é feito com [Flutter](https://flutter.dev/).
 
